@@ -1,7 +1,7 @@
 const SITE = {
   ten: "GU CÀ PHÊ",
   tagline: "Chúng tôi mua, nếm mù, chấm điểm — để bạn không phải đoán.",
-  capNhat: "13/10/2026",
+  capNhat: "06/12/2026",
   domain: "gucaphe.vn",
   // Dán GA4 Measurement ID (dạng G-XXXXXXX) vào đây để tự bật đo lường funnel.
   // Để trống "" thì không có analytics nào chạy — trang vẫn hoạt động bình thường.
@@ -30,7 +30,7 @@ const QUY_TRINH = [
      ĐẶC TẢ đầy đủ (thứ tự section, quy tắc ẩn/hiện): docs/product-review-spec.md
    ============================================================ */
 const SP = [
-  { id:"lb1", guPick:"editor", confidence:"blind_tested", selectionCriteria:{signature:true,community:true,khacBiet:true,hocThuat:true,benVung:true}, brand:"Sơn Pacamara", ten:"Lang Biang Specialty 250g", nhom:"hat", gia:270000, gram:250,
+  { id:"lb1", guPick:"editor", confidence:"blind_tested", selectionCriteria:{signature:true,community:true,khacBiet:true,hocThuat:true,benVung:true}, brand:"Sơn Pacamara", ten:"Lang Biang Specialty 250g", nhom:"hat", gia:300000, gram:250,
     slug:"son-pacamara-lang-biang", pha:["v60"],
     vungSlug:"lac-duong", xaHuyen:"Lạc Dương, Lâm Đồng",
     giong:"Catimor, Caturra", doCao:"~1.400–1.500m (vùng Lạc Dương)", process:"Natural", roast:"Light", ngayRang:"",

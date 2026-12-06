@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.gucaphe.vn/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/hero/brew-wide.jpg</image:loc></image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/roasting.jpg</image:loc></image:image>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/ca-phe</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cup-espresso.jpg</image:loc></image:image>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/vung-trong</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/da-lat.jpg</image:loc></image:image>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/art-natural-drying.jpg</image:loc></image:image>
@@ -81,21 +81,21 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/tin-tuc</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/band.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/gia-ca-phe</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/gia-hero.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/cach-test</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/espresso-pull.jpg</image:loc></image:image>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/espresso-pull.jpg</image:loc></image:image>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/son-pacamara-lang-biang</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/son-pacamara-lang-biang.jpg</image:loc></image:image>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/son-pacamara-pacamara</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/son-pacamara-pacamara.jpg</image:loc></image:image>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/son-pacamara-heirloom</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/son-pacamara-heirloom.jpg</image:loc></image:image>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/son-pacamara-fruit-mood</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/son-pacamara-fruit-mood.jpg</image:loc></image:image>
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/bui-fine-robusta-nam-ban</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/bui-fine-robusta-nam-ban.jpg</image:loc></image:image>
@@ -154,7 +154,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/tam-trinh-golden-birds-sanh-dieu</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/tam-trinh-golden-birds-sanh-dieu.jpg</image:loc></image:image>
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/dehavi-yellow-bourbon-cau-dat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/dehavi-yellow-bourbon-cau-dat.jpg</image:loc></image:image>
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/dehavi-arabica-pha-may</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/dehavi-arabica-pha-may.jpg</image:loc></image:image>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/dehavi-blend-pha-may</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/dehavi-blend-pha-may.jpg</image:loc></image:image>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/married-beans-red-bourbon-cau-dat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/married-beans-red-bourbon-cau-dat.jpg</image:loc></image:image>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/review/la-viet-rich-arabica-da-lat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/la-viet-rich-arabica-da-lat.jpg</image:loc></image:image>
@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/ca-phe-tu-goc-den-ly</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ca-phe-tu-goc-den-ly.jpg</image:loc></image:image>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/do-cao-khong-con-la-tat-ca</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/do-cao-khong-con-la-tat-ca.jpg</image:loc></image:image>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/vong-tron-huong-vi-robusta-2025</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/vong-tron-huong-vi-robusta-2025.jpg</image:loc></image:image>
@@ -235,7 +235,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/robusta-khong-chi-vi-dang</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/robusta-khong-chi-vi-dang.jpg</image:loc></image:image>
@@ -246,7 +246,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/natural-washed</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/natural-washed.jpg</image:loc></image:image>
@@ -257,7 +257,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/rang-sang-dam</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/rang-sang-dam.jpg</image:loc></image:image>
@@ -268,7 +268,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/co-xay</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/co-xay.jpg</image:loc></image:image>
@@ -279,7 +279,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/cong-thuc-pha</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/cong-thuc-pha.jpg</image:loc></image:image>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/do-tuoi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/do-tuoi.jpg</image:loc></image:image>
@@ -301,7 +301,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/vi-sao-specialty-dat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/vi-sao-specialty-dat.jpg</image:loc></image:image>
@@ -312,7 +312,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/ca-phe-nam-ban-nha-nao</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ca-phe-nam-ban-nha-nao.jpg</image:loc></image:image>
@@ -323,7 +323,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/vong-tron-huong-vi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/vong-tron-huong-vi.jpg</image:loc></image:image>
@@ -334,28 +334,28 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/ca-phe-dac-san-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ca-phe-dac-san-la-gi.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/arabica-robusta</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/arabica-robusta.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/ca-phe-chua</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ca-phe-chua.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/mua-goi-nao-dau-tien</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/mua-goi-nao-dau-tien.jpg</image:loc></image:image>
@@ -363,21 +363,21 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/co-can-may-dat-tien</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/co-can-may-dat-tien.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/bat-dau/gu-cham-diem-the-nao</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/gu-cham-diem-the-nao.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/vi-sao-ca-phe-nhieu-giong</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/vi-sao-ca-phe-nhieu-giong.jpg</image:loc></image:image>
@@ -385,7 +385,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/f1-hybrid-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/f1-hybrid-la-gi.jpg</image:loc></image:image>
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/ca-phe-se</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ca-phe-se.jpg</image:loc></image:image>
@@ -401,7 +401,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/bourbon-va-typica</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/bourbon-va-typica.jpg</image:loc></image:image>
@@ -409,7 +409,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/caturra-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/caturra-la-gi.jpg</image:loc></image:image>
@@ -417,7 +417,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/mundo-novo</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/mundo-novo.jpg</image:loc></image:image>
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/cau-dat-trong-arabica</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/cau-dat-trong-arabica.jpg</image:loc></image:image>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/fine-robusta-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/fine-robusta-la-gi.jpg</image:loc></image:image>
@@ -443,7 +443,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/pacamara-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/pacamara-la-gi.jpg</image:loc></image:image>
@@ -452,7 +452,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/xanh-lun-tr4-tr9</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/xanh-lun-tr4-tr9.jpg</image:loc></image:image>
@@ -460,7 +460,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/typica-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/typica-la-gi.jpg</image:loc></image:image>
@@ -469,7 +469,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/sl28-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/sl28-la-gi.jpg</image:loc></image:image>
@@ -477,7 +477,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/sl28-va-sl34</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/sl28-va-sl34.jpg</image:loc></image:image>
@@ -485,7 +485,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/gesha-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/gesha-la-gi.jpg</image:loc></image:image>
@@ -493,7 +493,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/ombligon-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/ombligon-la-gi.jpg</image:loc></image:image>
@@ -501,7 +501,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/centroamericano-h1</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/centroamericano-h1.jpg</image:loc></image:image>
@@ -509,7 +509,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/red-bourbon-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/red-bourbon-la-gi.jpg</image:loc></image:image>
@@ -518,7 +518,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/tha-1-la-gi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/tha-1-la-gi.jpg</image:loc></image:image>
@@ -526,7 +526,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc/catimor-da-lat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/catimor-da-lat.jpg</image:loc></image:image>
@@ -535,7 +535,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/bui-coffee-supply</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/bui-coffee-supply.jpg</image:loc></image:image>
@@ -544,7 +544,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/dehavi</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/dehavi.jpg</image:loc></image:image>
@@ -555,7 +555,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/tam-trinh</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/tam-trinh.jpg</image:loc></image:image>
@@ -564,7 +564,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/son-pacamara</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/son-pacamara.jpg</image:loc></image:image>
@@ -576,7 +576,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/the-married-beans</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/the-married-beans.jpg</image:loc></image:image>
@@ -585,7 +585,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/la-viet</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/la-viet.jpg</image:loc></image:image>
@@ -594,7 +594,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/vung-trong/cau-dat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cau-dat.jpg</image:loc></image:image>
@@ -605,7 +605,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/vung-trong/nam-ban</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/nam-ban.jpg</image:loc></image:image>
@@ -616,7 +616,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/vung-trong/lac-duong</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/lac-duong.jpg</image:loc></image:image>
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/vung-trong/da-lat</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/da-lat.jpg</image:loc></image:image>
