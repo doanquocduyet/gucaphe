@@ -9,7 +9,8 @@
       "tag": "Kiến thức",
       "ghiChu": "Hợp đăng đầu tháng 12 (đang vụ). Kiểm ở nguồn tháng thu hoạch Arabica (Cầu Đất, Lạc Dương, Đà Lạt) và Robusta trong tỉnh — Sở Nông nghiệp và Môi trường Lâm Đồng, Báo Lâm Đồng, Bảo tàng Lâm Đồng, WASI. Giải thích “new crop” trên bao bì nghĩa là gì và vì sao hạt mới hái chưa lên kệ ngay (sơ chế, phơi, nghỉ hạt — chỉ viết điều nguồn nói). Ghi rõ mốc thời gian vì tỉnh Lâm Đồng đã sáp nhập từ 01/07/2025. Không ghi giá.",
       "lienKet": ["/vung-trong/cau-dat", "/vung-trong/lac-duong", "/kien-thuc/do-tuoi", "/kien-thuc/ca-phe-tu-goc-den-ly"],
-      "trangThai": "todo"
+      "trangThai": "cho-duyet",
+      "ngayNhap": "2027-01-02"
     },
     {
       "id": "ca-phe-culi-la-gi",

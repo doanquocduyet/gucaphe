@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://www.gucaphe.vn/kien-thuc</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/art-natural-drying.jpg</image:loc></image:image>
@@ -532,6 +532,15 @@
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/og/cards/catimor-da-lat.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/regions/da-lat.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.gucaphe.vn/assets/img/products/green-beans.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.gucaphe.vn/kien-thuc/mua-thu-hoach-ca-phe-lam-dong</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.gucaphe.vn/assets/img/robusta-wheel-vi.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.gucaphe.vn/assets/img/art-natural-drying.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.gucaphe.vn/assets/img/art-2.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.gucaphe.vn/nha-rang/bui-coffee-supply</loc>

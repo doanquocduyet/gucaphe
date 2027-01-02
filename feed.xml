@@ -6,7 +6,7 @@
   <atom:link href="https://www.gucaphe.vn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Review và so sánh trung lập cà phê đặc sản Việt Nam. Mua thật, nếm mù, chấm điểm.</description>
   <language>vi-VN</language>
-  <lastBuildDate>Wed, 11 Nov 2026 01:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 01:00:00 GMT</lastBuildDate>
   <item>
     <title>[Tin] Đắk Lắk: Aeroco Coffee xuất container cà phê đặc sản Fine Robusta sang Mỹ</title>
     <link>https://www.gucaphe.vn/tin-tuc#aeroco-fine-robusta-container-hoa-ky-2026</link>
@@ -337,6 +337,13 @@
     <description>Catimor là nhóm vật liệu Arabica có nền di truyền từ Caturra và Timor Hybrid, mang gene chống chịu bệnh gỉ sắt mà vẫn giữ đặc điểm sản xuất hữu ích. Đây là vật liệu rất phổ biến trong Arabica Lâm Đồng; không thể kết luận Catimor “không ngon” chỉ vì tên — lô được chăm tốt, đúng môi trường vẫn có thể đạt chất lượng đáng chú ý.</description>
   </item>
   <item>
+    <title>Cà phê Lâm Đồng thu hoạch mùa nào? Khi nào có cà phê vụ mới (new crop)?</title>
+    <link>https://www.gucaphe.vn/kien-thuc/mua-thu-hoach-ca-phe-lam-dong</link>
+    <guid isPermaLink="true">https://www.gucaphe.vn/kien-thuc/mua-thu-hoach-ca-phe-lam-dong</guid>
+    <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+    <description>Vụ cà phê chính của Lâm Đồng tập trung khoảng tháng 11–12, có nơi kéo sang đầu tháng 1, sớm muộn tuỳ thời tiết từng năm. “New crop” là hạt nhân của vụ thu hoạch gần nhất đã sơ chế xong, khác với ngày rang in trên gói.</description>
+  </item>
+  <item>
     <title>Sơn Pacamara Lang Biang Specialty 250g — 9.3/10</title>
     <link>https://www.gucaphe.vn/review/son-pacamara-lang-biang</link>
     <guid isPermaLink="true">https://www.gucaphe.vn/review/son-pacamara-lang-biang</guid>
@@ -349,13 +356,6 @@
     <guid isPermaLink="true">https://www.gucaphe.vn/review/son-pacamara-pacamara</guid>
     <pubDate>Thu, 30 Jul 2026 01:00:00 GMT</pubDate>
     <description>Đã uống. Pacamara</description>
-  </item>
-  <item>
-    <title>Sơn Pacamara Heirloom Sơn Farm — 100% Arabica 250g</title>
-    <link>https://www.gucaphe.vn/review/son-pacamara-heirloom</link>
-    <guid isPermaLink="true">https://www.gucaphe.vn/review/son-pacamara-heirloom</guid>
-    <pubDate>Thu, 30 Jul 2026 01:00:00 GMT</pubDate>
-    <description>Đã uống. Heirloom (Arabica lâu năm)</description>
   </item>
 </channel>
 </rss>
